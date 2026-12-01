@@ -1,0 +1,4 @@
+line-solver
+numpy
+pandas
+matplotlib
